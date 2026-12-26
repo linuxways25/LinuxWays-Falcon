@@ -10,7 +10,7 @@ Beautiful by Design. Powerful by Architecture. Independent by Nature.
   <img src="https://img.shields.io/badge/Ecosystem-LinuxWays-38BDF8" alt="LinuxWays">
   <img src="https://img.shields.io/badge/Architecture-Rust--Native-86EFAC" alt="Rust Native">
   <img src="https://img.shields.io/badge/License-To%20Be%20Determined-lightgrey" alt="License">
-</p>---
+</p>
 
 Overview
 
