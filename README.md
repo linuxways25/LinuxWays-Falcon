@@ -1,4 +1,4 @@
-🦅 LinuxWays Falcon
+# 🦅 LinuxWays Falcon
 
 A New Perspective on Linux File Management Beautiful by Design. Powerful by Architecture. Independent by Nature.
 
