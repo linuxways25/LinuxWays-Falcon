@@ -1,130 +1,142 @@
 🦅 LinuxWays Falcon
 
-A New Perspective on Linux File Management.
+A New Perspective on Linux File Management
 
 Beautiful by Design. Powerful by Architecture. Independent by Nature.
 
-""Language" (https://img.shields.io/badge/Language-Rust-orange?logo=rust)" (https://www.rust-lang.org/)
-""Platform" (https://img.shields.io/badge/Platform-Linux-blue?logo=linux)" (https://www.kernel.org/)
-""Project" (https://img.shields.io/badge/Project-LinuxWays%20Ecosystem-38BDF8)" (https://github.com/linuxways25)
-""Architecture" (https://img.shields.io/badge/Architecture-Rust--Native-86EFAC)" (https://www.rust-lang.org/)
-""License" (https://img.shields.io/badge/License-TBD-lightgrey)" (#license)
-
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Rust-orange?logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Platform-Linux-blue?logo=linux&logoColor=white" alt="Linux">
+  <img src="https://img.shields.io/badge/Ecosystem-LinuxWays-38BDF8" alt="LinuxWays">
+  <img src="https://img.shields.io/badge/Architecture-Rust--Native-86EFAC" alt="Rust Native">
+  <img src="https://img.shields.io/badge/License-To%20Be%20Determined-lightgrey" alt="License">
+</p>---
 
 Overview
 
-LinuxWays Falcon is a modern, Rust-native file manager engineered to deliver a refined, intelligent, efficient, and dependable file management experience across Linux distributions.
+LinuxWays Falcon is a modern, Rust-native file manager designed to bring performance, elegance, reliability, and intelligent file management to the Linux desktop.
 
-Designed as part of the LinuxWays ecosystem, Falcon aims to combine the flexibility and productivity of advanced file managers with the elegance of a premium desktop application.
+Built as part of the LinuxWays ecosystem, Falcon aims to combine the productivity of advanced file management applications with a refined interface and a carefully engineered software architecture.
 
-Inspired by the productivity of multi-pane file management, the familiarity of traditional desktop workflows, and the engineering philosophy of Rust, Falcon is being developed with a clear objective:
+Inspired by the flexibility of multi-pane file management, the usability of traditional desktop environments, and the performance characteristics of Rust, Falcon has one ambitious objective:
 
-To build a next-generation Linux file manager that balances performance, usability, architectural independence, and long-term maintainability.
+To create a next-generation Linux file manager that delivers an exceptional user experience without compromising performance, security, or architectural independence.
 
-Falcon is designed for LinuxWays Core OS while maintaining a distribution-independent philosophy that makes it suitable for the wider Linux ecosystem.
+Falcon is being developed for LinuxWays Core OS while maintaining compatibility ambitions for the wider Linux ecosystem.
 
-Our Philosophy
+Vision & Philosophy
 
-Falcon follows five fundamental engineering principles:
+We believe a file manager should be more than a tool for browsing directories.
 
-Principle| Commitment
+It should be an intelligent, dependable, and efficient workspace that gives users complete control over their files and filesystem.
+
+Falcon follows six fundamental principles:
+
+Principle| Engineering Commitment
 Performance| Efficient resource utilization and responsive interactions.
-Reliability| Predictable behavior and robust filesystem operations.
-Independence| Minimal coupling with any particular desktop environment or distribution.
-Security| Safe filesystem handling and controlled privileged operations.
-Experience| A clean, intuitive, beautiful, and productive interface.
+Reliability| Predictable behavior and dependable filesystem operations.
+Independence| No unnecessary dependency on a particular Linux distribution.
+Security| Least privilege and safe filesystem handling.
+Flexibility| Adaptable workflows and customizable experiences.
+Design| A premium, intuitive, and consistent interface.
 
-We believe a file manager should never compromise system stability, consume unnecessary resources, or restrict users to a particular desktop environment.
-
----
-
-Design Vision
-
-Falcon takes inspiration from the productivity-oriented experience of applications such as Dolphin and X-plore, while establishing its own visual identity and interaction model.
-
-The goal is to deliver a premium desktop experience with:
-
-- Clean and modern interface design.
-- Intelligent navigation and filesystem browsing.
-- Flexible multi-pane workflows.
-- Consistent keyboard-driven productivity.
-- Context-aware file operations.
-- Customizable layouts and workspace preferences.
-- Smooth interactions without unnecessary visual complexity.
-
-Minimal where possible. Powerful where necessary.
+Our philosophy: Simplicity in experience. Sophistication in engineering.
 
 ---
 
-Core Architecture
+Design Direction
 
-Falcon is being developed with a Rust-native engineering philosophy.
+Falcon takes inspiration from the productivity of Dolphin and the multi-pane workflow of X-plore, while establishing its own distinctive Linux desktop identity.
 
-Rust provides memory safety, strong type guarantees, concurrency capabilities, and predictable resource management without requiring a garbage collector.
+<details>
+<summary><strong>Design objectives</strong></summary>- Premium desktop interface.
+- Modern navigation experience.
+- Intelligent sidebar and workspace organization.
+- Multi-tab browsing.
+- Dual-pane file management.
+- List and grid views.
+- Context-aware interactions.
+- Consistent typography and iconography.
+- Light and dark themes.
+- Configurable toolbars.
+- Keyboard-driven productivity.
+- Responsive layouts.
 
-Architectural Objectives
+</details>The objective is not to reproduce an existing file manager, but to develop an independent experience that combines the strongest ideas in modern file management.
+
+---
+
+Core Engineering Architecture
+
+Falcon is being designed around a modular Rust-native architecture.
+
+Rust offers memory safety, strong type guarantees, concurrency capabilities, and predictable resource management.
+
+Architectural Principles
 
 - Rust-first implementation.
-- Modular and maintainable codebase.
-- Clear separation between UI, filesystem, and application services.
-- Independent filesystem operation layer.
+- Modular application architecture.
+- Separation of interface and filesystem logic.
+- Independent filesystem operation engine.
 - Asynchronous I/O where appropriate.
-- Controlled concurrency for background operations.
-- Robust error handling and recovery.
-- Extensible architecture for future capabilities.
-- Minimal dependencies and responsible dependency management.
+- Controlled background processing.
+- Robust error handling.
+- Minimal and carefully selected dependencies.
+- Maintainable application services.
+- Long-term architectural flexibility.
 
 Architectural Independence
 
-Falcon should not depend on the internal implementation of LinuxWays Core OS.
+Falcon must not become dependent on the internal implementation of LinuxWays Core OS.
 
-Its application architecture should remain independent of:
+Its design should remain independent of:
 
 - Arch Linux-specific tooling.
 - A particular Linux distribution.
-- A single desktop environment.
-- A specific window manager.
-- Distribution-specific package management systems.
+- A specific desktop environment.
+- A particular window manager.
+- Distribution-specific package management.
 
-The objective is to make Falcon a genuinely portable Linux application.
+Falcon belongs to the Linux ecosystem, not to a single Linux distribution.
 
 ---
 
-Feature Roadmap
+Feature Architecture
 
-Falcon is being designed around a comprehensive feature architecture.
+The following capabilities represent Falcon's development objectives. Their implementation status will be documented as development progresses.
 
-1. File Management
+1. Advanced File Management
 
-- Browse directories and filesystem locations.
-- Create, rename, copy, move, and delete files.
+- File and directory browsing.
+- Create, rename, copy, move, and delete.
 - Directory creation and management.
 - File and folder properties.
 - Hidden file visibility.
-- File type recognition.
-- MIME-based application associations.
-- Drag-and-drop operations.
+- MIME type recognition.
+- File associations.
+- Drag-and-drop support.
+- Symbolic link handling.
 
-2. Advanced Navigation
+2. Intelligent Navigation
 
 - Multi-tab browsing.
-- Dual-pane file management.
-- Multi-pane workspace concepts.
+- Dual-pane interface.
+- Flexible workspace layouts.
 - Breadcrumb navigation.
-- Bookmarks and favorites.
 - Navigation history.
+- Bookmarks and favorites.
 - Quick-access locations.
-- Custom locations and paths.
+- Custom directory locations.
 
-3. Intelligent Search
+3. Search & Discovery
 
 - Fast filename search.
 - Recursive directory search.
 - File type filtering.
-- Size and modification-date filtering.
-- Search result navigation.
+- Size-based filtering.
+- Modification-date filtering.
 - Configurable search scopes.
+- Search result navigation.
 
 4. File Operations Engine
 
@@ -134,23 +146,23 @@ Falcon is being designed around a comprehensive feature architecture.
 - Conflict detection.
 - Duplicate filename handling.
 - Permission-aware operations.
-- Clear error reporting.
-- Safe handling of interrupted operations.
+- Error reporting.
+- Interrupted operation handling.
+- Safe filesystem interactions.
 
 5. Archive Management
 
-Future archive integration aims to support:
+Planned archive integration:
 
-- ZIP.
-- TAR.
-- GZIP.
-- XZ.
-- Zstandard.
-- Other commonly used Linux archive formats.
+- ZIP
+- TAR
+- GZIP
+- XZ
+- Zstandard
 
-Archive capabilities should use established, well-maintained libraries and system interfaces where appropriate.
+Archive support will prioritize established and well-maintained libraries.
 
-6. Advanced Linux Integration
+6. Linux Filesystem Integration
 
 - Filesystem permissions.
 - Ownership information.
@@ -159,127 +171,122 @@ Archive capabilities should use established, well-maintained libraries and syste
 - Removable storage.
 - External drives.
 - Filesystem capacity information.
-- Desktop application integration.
 - Network filesystem compatibility.
+- Desktop application integration.
 
 7. Premium User Experience
 
 - Modern icon system.
 - Light and dark themes.
-- Configurable toolbars.
-- List and grid views.
-- Flexible sorting and grouping.
+- Customizable toolbars.
+- List and grid layouts.
+- Sorting and grouping.
 - Adjustable sidebar.
-- Responsive interface.
 - Keyboard shortcuts.
 - Context menus.
+- Responsive interface.
 - Consistent visual language.
 
 ---
 
 Security & Reliability
 
-Security is a fundamental architectural requirement, not an optional feature.
+Security is a fundamental engineering requirement.
 
-Falcon aims to follow these principles:
+Falcon aims to follow a least-privilege security model and avoid unnecessary privileged operations.
 
-- Never execute arbitrary files automatically during browsing.
-- Avoid unnecessary elevated privileges.
-- Respect Linux filesystem permissions.
-- Clearly distinguish privileged operations.
-- Prevent accidental destructive operations.
-- Validate filesystem operation inputs.
-- Handle symbolic links carefully.
-- Protect against unsafe path handling.
-- Provide understandable error messages.
-- Avoid silent failures.
+Security Objectives
 
-Reliability First
+- No unnecessary root privileges.
+- Safe filesystem path handling.
+- Permission-aware file operations.
+- Careful symbolic link handling.
+- Protection against accidental destructive actions.
+- No automatic execution of arbitrary files during browsing.
+- Controlled privileged operations.
+- Clear error reporting.
+- Predictable application behavior.
 
-A file manager interacts directly with a user's most important data.
-
-Therefore, correctness must take priority over feature quantity.
-
-Falcon's engineering priorities include:
+Reliability Priorities
 
 1. Filesystem operation correctness.
 2. Data integrity.
-3. Predictable application behavior.
-4. Graceful error handling.
-5. Resource efficiency.
+3. Resource efficiency.
+4. Error recovery.
+5. Stability under intensive workloads.
 6. Long-term maintainability.
+
+Data integrity always takes priority over convenience and feature quantity.
 
 ---
 
 Technology Stack
 
 Component| Technology
-Primary language| Rust
-Application architecture| Modular Rust architecture
-Filesystem operations| Rust filesystem APIs
-Asynchronous operations| Tokio or an appropriately selected async runtime
-UI framework| To be finalized
-Build system| Cargo
-Version control| Git
-Development platform| Linux
-Primary distribution| LinuxWays Core OS
+Programming Language| Rust
+UI Framework| Under evaluation
+Build System| Cargo
+Filesystem Layer| Rust-native
+Async Processing| To be finalized
+Version Control| Git
+Primary Platform| Linux
+Development Environment| LinuxWays Core OS
 
-Technology choices will be evaluated according to stability, maintainability, performance, licensing, and long-term independence.
+Technology selections will prioritize stability, performance, licensing, maintainability, and architectural independence.
 
 ---
 
 Development Roadmap
 
-Falcon will follow a phased development strategy.
+Falcon follows a phased development strategy designed to establish a reliable foundation before introducing advanced functionality.
 
-Phase 1 — Foundation
+Phase 1 — Core Foundation
 
-- Core application architecture.
-- Rust project structure.
+- Project architecture.
+- Rust application foundation.
 - Filesystem abstraction.
-- Basic directory browsing.
-- File and folder operations.
+- Directory browsing.
+- Basic file operations.
 - Error handling.
-- Initial interface.
+- Initial user interface.
 
-Phase 2 — Productivity
+Phase 2 — Productivity Engineering
 
 - Multi-tab navigation.
 - Dual-pane interface.
 - Search engine.
 - Bookmarks.
-- File previews.
 - Background operations.
 - Keyboard shortcuts.
+- File metadata.
 
 Phase 3 — Advanced Capabilities
 
-- Archive management.
-- Advanced filesystem integration.
+- Archive integration.
+- Advanced filesystem support.
 - Removable storage.
 - Network locations.
-- Customizable workspace.
-- Extended metadata support.
+- File previews.
+- Workspace customization.
 
-Phase 4 — Hardening
+Phase 4 — Stability & Hardening
 
 - Comprehensive testing.
-- Filesystem edge-case validation.
+- Filesystem edge-case testing.
 - Performance profiling.
 - Memory optimization.
 - Security review.
 - Accessibility improvements.
-- Packaging and distribution testing.
+- Packaging validation.
 
 Phase 5 — Ecosystem Integration
 
 - LinuxWays Core OS integration.
-- LinuxWays Control Center integration where appropriate.
-- Independent Linux distribution packages.
+- Control Center integration where appropriate.
+- Independent Linux packaging.
 - Release automation.
+- Documentation.
 - Long-term maintenance.
-
-Roadmap items represent development objectives, not necessarily currently implemented features.
 
 ---
 
@@ -290,19 +297,19 @@ Prerequisites
 - Linux operating system.
 - Rust toolchain.
 - Cargo.
-- Required development libraries for the selected UI framework.
+- Development dependencies required by the selected UI framework.
 
-Install Rust using the official Rust installation instructions:
+Install Rust:
 
 https://www.rust-lang.org/tools/install
 
-Clone the Repository
+Clone Repository
 
 git clone https://github.com/linuxways25/LinuxWays-Falcon.git
 
 cd LinuxWays-Falcon
 
-Build
+Development Build
 
 cargo build
 
@@ -310,35 +317,36 @@ Run Tests
 
 cargo test
 
-Production Build
+Optimized Release Build
 
 cargo build --release
 
-Build and execution instructions will evolve as the application architecture and dependencies are finalized.
+Build and execution instructions will be updated as the application implementation evolves.
 
 ---
 
-Supported Platforms
+Linux Compatibility
 
-Falcon's primary target is Linux.
+Falcon is designed with Linux distribution independence as a core architectural objective.
 
-Its distribution-independent development philosophy aims to support:
+Target distributions include:
 
-- LinuxWays Core OS.
-- Arch Linux.
-- Debian.
-- Ubuntu.
-- Fedora.
-- openSUSE.
-- Other compatible Linux distributions.
+Distribution| Target
+LinuxWays Core OS| Primary
+Arch Linux| Planned
+Debian| Planned
+Ubuntu| Planned
+Fedora| Planned
+openSUSE| Planned
+Other Linux distributions| Compatibility dependent
 
-Actual compatibility will depend on the selected UI framework, system libraries, and packaging implementation.
+Actual compatibility will depend on the selected UI framework, system libraries, and packaging requirements.
 
 ---
 
 Project Structure
 
-The intended modular architecture will separate application responsibilities:
+The following illustrates the intended modular organization:
 
 LinuxWays-Falcon/
 │
@@ -370,84 +378,108 @@ LinuxWays-Falcon/
     ├── operations/
     └── integration/
 
-Illustrative target structure; the actual repository structure may differ.
+Illustrative architecture; actual implementation may differ.
+
+---
+
+Testing & Quality Assurance
+
+Falcon's development process will prioritize correctness and stability.
+
+Planned testing areas include:
+
+- Unit testing.
+- Filesystem integration testing.
+- File operation validation.
+- Permission handling.
+- Symbolic link testing.
+- Large directory testing.
+- Large file operations.
+- Error and recovery testing.
+- Performance benchmarking.
+- Memory utilization testing.
+- Distribution compatibility testing.
+
+Every major feature should be validated before being considered production-ready.
 
 ---
 
 Contributing
 
-We welcome developers, Rust engineers, Linux enthusiasts, desktop application developers, testers, and open-source contributors.
+We welcome contributions from:
 
-Contributions can help improve:
+- Rust developers.
+- Linux engineers.
+- Desktop application developers.
+- UI/UX designers.
+- Security researchers.
+- Quality assurance engineers.
+- Open-source enthusiasts.
+- Technical documentation contributors.
 
-- Rust architecture.
-- Filesystem reliability.
-- Interface design.
-- Performance.
-- Security.
-- Testing.
-- Documentation.
-- Linux distribution compatibility.
+Contribution Guidelines
 
-Before submitting a contribution:
+1. Review the existing architecture.
+2. Follow established Rust conventions.
+3. Write maintainable and readable code.
+4. Include appropriate tests.
+5. Document architectural changes.
+6. Submit focused pull requests.
 
-1. Review the existing project structure.
-2. Follow established coding conventions.
-3. Include appropriate tests.
-4. Document significant architectural changes.
-5. Submit focused pull requests.
-
-Quality, maintainability, and engineering discipline matter more than the number of contributions.
+We value engineering quality, collaboration, and sustainable development.
 
 ---
 
 LinuxWays Ecosystem
 
-Falcon is part of a broader vision to develop independent, modern, and professionally engineered open-source software.
+Falcon is part of the broader LinuxWays open-source engineering ecosystem.
 
-Explore the LinuxWays ecosystem:
+Project| Description
+LinuxWays Core OS| Arch-based rolling-release Linux distribution.
+LinuxWays Willow| Rust-native terminal emulator.
+LinuxWays Guardian| Linux security intelligence and system protection platform.
+LinuxWays Falcon| Rust-native file management platform.
 
-- LinuxWays Core OS — A modern Arch-based, rolling-release Linux distribution.
-- LinuxWays Willow — A Rust-native terminal emulator.
-- LinuxWays Guardian — A Linux security intelligence and system protection platform.
-- LinuxWays Falcon — A Rust-native file management platform.
+Explore the ecosystem:
 
-Each project follows a common philosophy: independence, performance, reliability, and thoughtful engineering.
+- Website: https://linuxways-core.lovable.app
+- GitHub: https://github.com/linuxways25
 
 ---
 
-Project Identity
+Project Information
 
-Project: LinuxWays Falcon
-Category: Linux File Manager
-Implementation: Rust-native
-Primary Platform: Linux
-Ecosystem: LinuxWays
-Development Model: Open Source
-Repository: https://github.com/linuxways25/LinuxWays-Falcon
-
-Developed by LinuxWays
-
-Website: https://linuxways-core.lovable.app
-GitHub: https://github.com/linuxways25
+Attribute| Details
+Project Name| LinuxWays Falcon
+Category| File Manager
+Language| Rust
+Architecture| Rust-Native
+Platform| Linux
+Primary Ecosystem| LinuxWays
+Development Model| Open Source
+Repository| LinuxWays-Falcon
 
 ---
 
 License
 
-The project license will be specified in the repository's "LICENSE" file.
+The project's licensing terms will be established in the repository's "LICENSE" file.
+
+Please refer to that file for the applicable license and usage conditions.
 
 ---
 
 Our Commitment
 
-We are not building Falcon simply to add another file manager to the Linux ecosystem.
+We are not building Falcon simply to introduce another file manager into the Linux ecosystem.
 
-We are building it to demonstrate what thoughtful engineering, architectural independence, Rust, and a commitment to quality can bring to the Linux desktop.
+We are building it with a long-term engineering vision: to create an independent, dependable, beautiful, and highly capable file management platform.
 
-Our ambition is to create a file manager that users can trust every day, developers can extend confidently, and Linux distributions can integrate without unnecessary dependencies.
+A platform that respects user freedom, protects data integrity, embraces open-source collaboration, and remains independent of distribution-specific limitations.
 
-No unnecessary complexity. No compromises on reliability. No limitations imposed by a single distribution.
+We believe great software is not defined by the number of features it offers, but by how intelligently, reliably, and consistently those features work.
+
+Quality before quantity. Stability before complexity. Independence by design.
 
 ---
 
@@ -457,4 +489,4 @@ Explore Freely. Manage Intelligently. Fly Beyond Limits.
 
 Minimal. Fast. Yours.
 
-An independent LinuxWays engineering initiative.
+Developed with passion and engineering discipline by LinuxWays.
