@@ -1,8 +1,6 @@
 🦅 LinuxWays Falcon
 
-A New Perspective on Linux File Management
-
-Beautiful by Design. Powerful by Architecture. Independent by Nature.
+A New Perspective on Linux File Management Beautiful by Design. Powerful by Architecture. Independent by Nature.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-Rust-orange?logo=rust&logoColor=white" alt="Rust">
